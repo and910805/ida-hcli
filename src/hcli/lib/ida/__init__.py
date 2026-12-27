@@ -1139,7 +1139,7 @@ def find_current_ida_install_directory() -> Path:
 def explain_missing_current_installation_directory(
     console: rich.console.Console, error: MissingCurrentInstallationDirectory
 ) -> None:
-    console.print(f"[red]Error[/red]: {escape(str(error))}", soft_wrap=True)
+    console.print(f"[red]Error[/red]: {escape(str(error))}")
     console.print("")
     console.print("You can configure this in two ways:")
     console.print("")

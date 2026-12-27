@@ -28,7 +28,7 @@ def output_current_ida_install_dir() -> None:
     try:
         resolved = resolve_current_ida_install_directory()
     except MissingCurrentInstallationDirectory as e:
-        console.print(f"[yellow]No default IDA installation: {escape(str(e))}[/yellow]", soft_wrap=True)
+        console.print(f"[yellow]No default IDA installation: {escape(str(e))}[/yellow]")
     else:
         console.print(f"[green]Current IDA installation: {resolved.path}[/green] [grey69]({resolved.source})[/grey69]")
 
